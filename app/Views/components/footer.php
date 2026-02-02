@@ -1,6 +1,6 @@
 <!-- Footer -->
 <footer class="bg-gradient-to-r from-agro-dark-green to-green-800 text-white pt-16 pb-8">
-    <div class="container mx-auto px-4">
+    <div class="container mx-auto px-4 lg:px-16">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
             
             <!-- Logo e Descrição -->
@@ -98,65 +98,61 @@
             </div>
             
             <!-- Contact Info -->
+           <!-- Contact Info -->
+<div>
+    <h4 class="font-semibold mb-4 text-lg">INFORMAÇÕES DE CONTATO</h4>
+    <ul class="space-y-4">
+        <li class="flex items-start">
+            <i class="fas fa-phone mt-1 mr-3 text-agro-light-green"></i>
             <div>
-                <h4 class="font-semibold mb-4 text-lg">INFORMAÇÕES DE CONTATO</h4>
-                <ul class="space-y-4">
-                    <li class="flex items-start">
-                        <i class="fas fa-phone mt-1 mr-3 text-agro-light-green"></i>
-                        <div>
-                            <p class="text-gray-300">+258 123 456 789</p>
-                        </div>
-                    </li>
-                    <li class="flex items-start">
-                        <i class="fas fa-envelope mt-1 mr-3 text-agro-light-green"></i>
-                        <div>
-                            <p class="text-gray-300">info@agricultura.com</p>
-                        </div>
-                    </li>
-                    <li class="flex items-start">
-                        <i class="fas fa-map-marker-alt mt-1 mr-3 text-agro-light-green"></i>
-                        <div>
-                            <p class="text-gray-300">Av. Principal, Nº 123<br>Maputo, Moçambique</p>
-                        </div>
-                    </li>
-                </ul>
+                <a href="tel:+258853592701" class="text-gray-300 hover:text-white transition">
+                    +258 85 35 92701
+                </a>
             </div>
+        </li>
+        
+        <li class="flex items-start">
+            <i class="fas fa-envelope mt-1 mr-3 text-agro-light-green"></i>
+            <div>
+                <a href="mailto:info@taresites.com" class="text-gray-300 hover:text-white transition">
+                    info@taresites.com
+                </a>
+            </div>
+        </li>
+        <li class="flex items-start">
+            <i class="fas fa-map-marker-alt mt-1 mr-3 text-agro-light-green"></i>
+            <div>
+                <p class="text-gray-300">
+                    Beira, Moçambique
+                </p>
+            </div>
+        </li>
+        <li class="flex items-start">
+            <i class="fab fa-whatsapp mt-1 mr-3 text-green-400"></i>
+            <div>
+                <a href="https://wa.me/258853592701" 
+                   target="_blank"
+                   class="text-gray-300 hover:text-white transition">
+                    WhatsApp
+                </a>
+            </div>
+        </li>
+    </ul>
+</div>
+
             
         </div>
         
         <!-- Bottom Bar -->
         <div class="border-t border-white/10 pt-8">
             <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-300">
-                <p>© <?= date('Y') ?> AgroLanding. Todos os direitos reservados.</p>
-                <p class="mt-2 md:mt-0">
-                    Desenvolvido com <i class="fas fa-heart text-red-500"></i> para a agricultura
-                </p>
+                <p>© 2026 Taresites. Todos os direitos reservados.</p>
+                    <p class="mt-2 md:mt-0">
+                        Desenvolvido pela <span class="font-semibold">Taresites</span>
+                    </p>
+
             </div>
         </div>
     </div>
 </footer>
 
-<!-- Scroll to Top Button -->
-<button id="scrollToTop" class="fixed bottom-8 right-8 bg-agro-green text-white w-12 h-12 rounded-full shadow-lg hover:bg-agro-dark-green transition opacity-0 pointer-events-none z-50">
-    <i class="fas fa-arrow-up"></i>
-</button>
-
-<script>
-    // Scroll to Top functionality
-    const scrollToTopBtn = document.getElementById('scrollToTop');
-    
-    window.addEventListener('scroll', () => {
-        if (window.pageYOffset > 300) {
-            scrollToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
-        } else {
-            scrollToTopBtn.classList.add('opacity-0', 'pointer-events-none');
-        }
-    });
-    
-    scrollToTopBtn.addEventListener('click', () => {
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth'
-        });
-    });
-</script>

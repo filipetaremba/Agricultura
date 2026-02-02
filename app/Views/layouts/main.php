@@ -50,9 +50,22 @@
     
     <!-- Footer -->
     <?= $this->include('components/footer') ?>
-    
+    <a id="whatsapp-btn"
+        href="https://wa.me/258853592701?text=Ola,%20Quero%20ter%20mais%20informacoes%20para%20poder%20construir%20uma%20pagina%20web%20igual%20a%20esta"
+        target="_blank"
+        class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition opacity-0 scale-90 z-50">
+            <i class="fab fa-whatsapp text-3xl"></i>
+        </a>
     <!-- Scripts -->
     <script>
+        setTimeout(() => {
+            const whatsappBtn = document.getElementById('whatsapp-btn');
+            if (whatsappBtn) {
+                whatsappBtn.classList.remove('opacity-0', 'scale-90');
+                whatsappBtn.classList.add('opacity-100', 'scale-100');
+            }
+        }, 3000);
+    
         // Mobile Menu Toggle
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
